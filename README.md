@@ -24,6 +24,7 @@ Analysis Tool
 LLM Explanation Tool
           ↓
 Streamlit Dashboard
+
 📂 Project Structure
 medical_agent/
 │
@@ -37,6 +38,8 @@ medical_agent/
 ├── reports/
 │
 └── .env
+
+
 📄 File Responsibilities
 1. state.py
 Purpose
